@@ -1,16 +1,39 @@
-# Week 1 Cybersecurity Mini Project
+# Linux Log Monitoring & Alert System
 
-## Topics Covered
-- Linux Basics
-- Networking & Nmap
-- HTTP Fundamentals
-- SQL Injection
-- Cross-Site Scripting (XSS)
+A product-style SOC mini project that monitors Linux authentication logs to detect brute-force login attempts and trigger alerts.
 
-## Project Description
-This project demonstrates basic system and web reconnaissance techniques
-used in ethical hacking and penetration testing.
+## Features
+- Monitors `/var/log/auth.log`
+- Detects repeated failed login attempts
+- Configurable alert threshold
+- Generates alerts and incident reports
+- Simulates Tier-1 SOC analyst workflow
 
-## Disclaimer
-All testing was performed on intentionally vulnerable applications
-for educational purposes only.
+## Tech Stack
+- Linux (Ubuntu)
+- Bash Scripting
+- Log Analysis
+- SOC Fundamentals
+
+## Project Structure
+
+bin/          → Orchestrator script  
+detectors/   → Detection logic  
+config/      → Configurable thresholds  
+alerts/      → Alert logs  
+reports/     → Incident reports
+
+How to Run
+
+chmod +x detectors/brute_force_detector.sh
+chmod +x bin/monitor.sh
+sudo bash bin/monitor.sh
+
+Sample Output
+
+Linux Log Monitoring & Alert System
+SAFE: 0 failed attempts
+System Normal
+
+Author
+Mohammad Shadullah
